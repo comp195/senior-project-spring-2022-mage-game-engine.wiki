@@ -1,12 +1,12 @@
 ## Project Plan
-<Upload GANTT chart>
+[Upload GANTT chart]
 
 ### Completed Activities
 * Repository setup and driver/SDK installation
-** Setup builds on two different machines, to prepare cross-platform tests later
+* * Setup builds on two different machines, to prepare cross-platform tests later
 * Creating Vulkan window
-** Window created on both test machines
-** Separated into window class and header
+* * Window created on both test machines
+* * Separated into window class and header
 
 ### Behind Schedule
 * Shader rendering

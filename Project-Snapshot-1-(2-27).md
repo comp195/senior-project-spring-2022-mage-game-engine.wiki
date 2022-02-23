@@ -15,3 +15,4 @@
 * Finish shader rendering in order to draw first triangle
 * Further progress down graphics pipeline
 * Implement camera and input management to move around game scene
+* Transition work onto development branch, for good practice ;)

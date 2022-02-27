@@ -1,5 +1,5 @@
 ## Project Plan
-[Upload GANTT chart]
+![](https://i.imgur.com/y6hyaSr.png)
 
 ### Completed Activities
 * Repository setup and driver/SDK installation

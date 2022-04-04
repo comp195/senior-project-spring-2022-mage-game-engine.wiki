@@ -1,5 +1,5 @@
 ## Project Plan
-* Updated picture to be featured soon
+[](https://i.imgur.com/N3OKmAR.png)
 
 ### Completed Activities
 * Essentially finished with backend work

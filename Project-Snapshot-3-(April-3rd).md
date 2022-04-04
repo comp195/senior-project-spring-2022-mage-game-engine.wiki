@@ -1,5 +1,5 @@
 ## Project Plan
-[](https://i.imgur.com/N3OKmAR.png)
+![](https://i.imgur.com/N3OKmAR.png)
 
 ### Completed Activities
 * Essentially finished with backend work

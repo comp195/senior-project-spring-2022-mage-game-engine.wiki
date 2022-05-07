@@ -10,7 +10,7 @@ This was the first major objective for this project, as it proved the successful
 
 ![](https://i.imgur.com/jQT6gqC.png)
 
-The code for the 2D Triangle testing exists in the final code of the project within the vertex and fragment shaders. The information for the triangle and its colors is explicitly stated within the files themselves. I was able to render different colors easily, and left the "rainbow" triangle as the final demonstration to show the capability of multi-color rendering.
+The code for the 2D Triangle testing exists in the final code of the project within the vertex and fragment shaders. The information for the triangle and its colors is explicitly stated within the shader files themselves. I was able to render different colors easily, and left the "rainbow" triangle as the final demonstration to show the capability of multi-color rendering.
 
 ### 3D Cube
 

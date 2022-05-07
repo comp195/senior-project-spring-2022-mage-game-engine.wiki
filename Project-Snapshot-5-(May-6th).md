@@ -1,5 +1,6 @@
 ## Project Plan
-![]()
+![](https://i.imgur.com/NZ2Cirs.png)
+* At the end of the semester!
 
 ### Completed Activities
 * Finished camera work alongside game object/model categorization

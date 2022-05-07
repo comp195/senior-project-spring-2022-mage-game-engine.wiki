@@ -8,3 +8,5 @@
 
 [Project Snapshot 5](https://github.com/comp195/senior-project-spring-2022-mage-game-engine/wiki/Project-Snapshot-5-(May-6th))
 
+[Testing and Evaluation](https://github.com/comp195/senior-project-spring-2022-mage-game-engine/wiki/Testing-and-Evaluation)
+

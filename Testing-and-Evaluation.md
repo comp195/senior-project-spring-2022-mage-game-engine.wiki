@@ -22,7 +22,7 @@ Unfortunately, I wasn't able to complete this objective before Senior Project Da
 
 I was convinced that this might've been due to issues with the camera placement, which I had worked on between successful tests of the 2D Triangle and any successful 3D Cube test. However, no amount of tinkering with the camera properties would fix this, and tests with the 2D Triangle still properly loaded it onto the screen. I was then convinced (and still am) that the problem lies somewhere within the artist.cpp (drawing) source file, or transport.cpp (object loading) source file, as I combed through the game object and model files for issues and found none. This will be something I investigate further after graduation.
 
-The code for the 3D Cube also exists within the final code of the project, within the test-game.cpp source file. Previous versions of the vertex and fragment shaders were required to test it, as these would implicitly pass information regarding what would be later loaded into the command buffer.
+The code for the 3D Cube also exists within the final code of the project, though unused, within the test-game.cpp source file. Previous versions of the vertex and fragment shaders were required to test it, as these would implicitly pass information regarding what would be later loaded into the command buffer.
 
 ### Lighting and Texture Mapping
 
